@@ -1,0 +1,6 @@
+{
+  "name": "Charmorra – Virtual Phone Case Try-On",
+  "description": "Ứng dụng thương mại điện tử và phòng thử ốp lưng điện thoại trực tuyến cho thương hiệu Charmorra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
